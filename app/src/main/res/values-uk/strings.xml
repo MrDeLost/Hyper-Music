@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Hyper Music</string>
+    <string name="notification_channel_name">Відтворення музики</string>
+    <string name="notification_channel_desc">Керування треком у центрі керування та острівці</string>
+</resources>

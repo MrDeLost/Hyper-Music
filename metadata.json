@@ -1,0 +1,6 @@
+{
+  "name": "Hyper Music",
+  "description": "Offline HyperOS-inspired music player with animated aurora gradients, playlists, monthly top tracks, beat-reactive equalizer, floating island capsule, and media controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

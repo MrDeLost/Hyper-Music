@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Hyper Music</string>
+    <string name="notification_channel_name">Media Playback</string>
+    <string name="notification_channel_desc">Now playing controls and island updates</string>
+</resources>
